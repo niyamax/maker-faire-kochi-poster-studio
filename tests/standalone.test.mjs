@@ -19,7 +19,7 @@ test('the standalone product exposes exactly its supported editing choices',()=>
   assert.deepEqual(LAYOUT_IDS,['stack','offset','centered']);
   assert.deepEqual(STYLE_IDS,['original','jostle']);
   assert.deepEqual(PALETTES.map(({id,bg,fg})=>[id,bg,fg]),[
-    ['maker','#FFFFFF','#ED1C24'],['maker-red','#ED1C24','#FFFFFF'],
+    ['maker','#FFFFFF','#EA002A'],['maker-red','#EA002A','#FFFFFF'],
   ]);
   assert.equal(Object.keys(FORMATS).length,5);
 });

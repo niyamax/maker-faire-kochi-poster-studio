@@ -21,7 +21,7 @@ const repo = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 export const DEFAULTS = {
   width: 1080, height: 1920, fps: 30, duration: 10,
   // `text`, `bar` and `barText` default to fg, fg and bg when left out.
-  colors: {bg: '#ED1C24', fg: '#FFFFFF'},
+  colors: {bg: '#EA002A', fg: '#FFFFFF'},
   logo: 'long-white',
   treatment: 'air',
   story: '', url: '',

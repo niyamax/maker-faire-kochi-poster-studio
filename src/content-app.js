@@ -185,7 +185,7 @@ function syncCaption(){
   const item=currentItem();if(!item)return;$('#auto-caption').textContent=contentCaption({...item,caption:''},workspace.event);
 }
 function syncSwatches(){
-  const palette={ 'maker-red':['#ed1c24','#ffffff','#00aeef'],maker:['#ffffff','#ed1c24','#00aeef'],'maker-cyan':['#00aeef','#ffffff','#ed1c24']}[currentItem()?.palette]||[];
+  const palette={ 'maker-red':['#ea002a','#ffffff','#00aeef'],maker:['#ffffff','#ea002a','#00aeef'],'maker-cyan':['#00aeef','#ffffff','#ea002a']}[currentItem()?.palette]||[];
   $('#content-swatches').replaceChildren(...palette.map(colour=>{const swatch=el('span');swatch.style.background=colour;swatch.title=colour;return swatch;}));
 }
 function resolvedLogo(item){

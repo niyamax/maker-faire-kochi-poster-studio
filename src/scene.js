@@ -14,8 +14,8 @@ import {FORMATS,addText,cleanHeadline,cleanDetail,getImageSilhouette,loadPosterI
 export {FORMATS,cleanHeadline,cleanDetail,drawPosterScene,posterSVG,hitPosterImage,hitPosterLetter} from './scene-renderer.js';
 
 export const PALETTES=Object.freeze([
-  {id:'maker',name:'White paper',bg:'#FFFFFF',fg:'#ED1C24'},
-  {id:'maker-red',name:'Red paper',bg:'#ED1C24',fg:'#FFFFFF'},
+  {id:'maker',name:'White paper',bg:'#FFFFFF',fg:'#EA002A'},
+  {id:'maker-red',name:'Red paper',bg:'#EA002A',fg:'#FFFFFF'},
 ]);
 
 export function makerPaletteId(id,fallback='maker'){
