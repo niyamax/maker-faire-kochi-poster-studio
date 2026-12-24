@@ -12,7 +12,7 @@ const pullBack = {start:1.85, end:3.24};
 const photoCollapse = {start:16.50, end:17.23};
 const dateFold = {start:photoCollapse.end, end:17.99};
 const crease = {left:974, right:918};
-const red = '#ED1C24';
+const red = '#EA002A';
 const white = '#FFFFFF';
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const images = Object.fromEntries(Object.entries(assets).map(([name, src]) => [name, Object.assign(new Image(), {src})]));

@@ -10,7 +10,7 @@ const FORMATS=CONTENT_FORMATS;
 const MARGIN=64;
 const CONTENT_PALETTES=[
   ...PALETTES,
-  {id:'maker-cyan',bg:'#00AEEF',fg:'#FFFFFF',accent:'#ED1C24',ink:'#172C35'},
+  {id:'maker-cyan',bg:'#00AEEF',fg:'#FFFFFF',accent:'#EA002A',ink:'#172C35'},
 ];
 const clamp=(n,min,max)=>Math.max(min,Math.min(max,n));
 const value=(input,fallback='')=>typeof input==='string'&&input.trim()?input.trim():fallback;

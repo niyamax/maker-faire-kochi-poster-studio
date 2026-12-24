@@ -91,7 +91,7 @@ Animate a row by animating its weight. Start from `swap.mjs`, which is the short
 
 ## Maker Faire Kochi awareness
 
-These two reels share Maker Faire red `#ED1C24`, white `#FFFFFF`, real event photos, and the Studio’s stretching letterforms. Each has its own motion. **What Is a Maker Faire?** pulls a full-bleed cover into a frame and uses diagonal photo windows. **How Can I Take Part?** keeps three roles in one composition and grows each photo band in turn.
+These two reels share Maker Faire red `#EA002A`, white `#FFFFFF`, real event photos, and the Studio’s stretching letterforms. Each has its own motion. **What Is a Maker Faire?** pulls a full-bleed cover into a frame and uses diagonal photo windows. **How Can I Take Part?** keeps three roles in one composition and grows each photo band in turn.
 
 | Reel | Production guide | Runtime |
 | --- | --- | --- |

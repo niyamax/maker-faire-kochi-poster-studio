@@ -6,7 +6,7 @@ const lettering = {style:'original', pressure:.82, contrast:.14};
 function shape(words, box, phase, energy, treatment) {
   const layout = layoutTreatment(words, box, treatment, phase, energy, lettering, FLOW_CURVE);
   const scene = {width:1080,height:1920,ops:[]};
-  appendTreatmentArtwork(scene, layout, {fg:'#fff', bg:'#ed1c24'}, box);
+  appendTreatmentArtwork(scene, layout, {fg:'#fff', bg:'#ea002a'}, box);
   return {layout, ops:scene.ops};
 }
 
